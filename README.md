@@ -4,14 +4,6 @@
 
 By [Weizhi Liu](https://scholar.google.com/citations?user=4y-6mXgAAAAJ&hl=zh-CN)
 
-## 排序与收录说明
-
-- 分级依据：[CCF 2026 第七版正式目录](https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml)（2026-03-31 发布，2026-04-09 勘误）；本文统一使用 2026 版分级整理各年份论文，不表示其发表当年的等级。
-- 排序规则：保留研究分类；各分类内按**年份从新到旧**，同一年依次为 **A刊 → A会 → B会 → B刊 → 其他正式发表 → 预印本**。同组按会议/期刊名称及论文标题排序。
-- “其他正式发表”包括 CCF C 类、未列入目录的正式会议/期刊，以及 Findings；不将 Findings 按对应主会分级。ICLR 按 A会、IJCAI 和 Interspeech 按 B会处理。
-- 采用正式发表/接收年份；仅有预印本的条目按预印本年份。旧刊名与更名后刊名按论文发表版本保留，均采用全称加常用简称的写法。
-- Links：Paper 为论文 PDF，Code 为代码或研究材料，Demo 为演示。仅列出已核实的链接。
-
 ## 快速导航
 
 - [智能体水印](#agent-watermarking)

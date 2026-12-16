@@ -1,4 +1,4 @@
-# DialogStego：面向隐蔽对话的双通道安全 GAN 语音隐写
+﻿# DialogStego：面向隐蔽对话的双通道安全 GAN 语音隐写
 
 ## 0. 翻译摘要原文
 
@@ -49,7 +49,7 @@ DialogStego 因此把安全问题拆成两个信道：
 封面编码器接收 80 维 Mel 频谱，经过转置卷积、两层 512 通道卷积、ReLU、BatchNorm 和 40 单元双向 LSTM，得到封面潜在表示：
 
 $$
-E(C_m)=\operatorname{BiLSTM}(\operatorname{Conv}(\operatorname{ConvT}(C_m))).
+E(C_m)=\mathrm{BiLSTM}(\mathrm{Conv}(\mathrm{ConvT}(C_m))).
 $$
 
 BiLSTM 用于捕获时间上下文，使嵌入模块不仅处理局部频谱，还能利用语音序列结构。

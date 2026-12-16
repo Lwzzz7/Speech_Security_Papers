@@ -1,4 +1,4 @@
-# XAttnMark：用交叉注意力统一鲁棒检测与身份归因
+﻿# XAttnMark：用交叉注意力统一鲁棒检测与身份归因
 
 ## 0. 翻译摘要原文
 
@@ -33,7 +33,7 @@ XAttnMark 继承 AudioSeal 波形生成器/检测器主干。生成端把 K-bit 
 
 将共享表相邻 0/1 项拼成 $E'\in\mathbb R^{K\times2H}$，线性投影为 key/value。检测器重建的时序 latent $\tilde h_x\in\mathbb R^{T\times H}$ 先通过时间解调 $W_{dem}$ 变成 K 个 position query，再计算
 
-$$A=\operatorname{softmax}(QK^\top/\sqrt H),\qquad \tilde V_x=\operatorname{ELU}(AV).$$
+$$A=\mathrm{softmax}(QK^\top/\sqrt H),\qquad \tilde V_x=\mathrm{ELU}(AV).$$
 
 最后每个位置经共享/独立线性头和 sigmoid 输出 bit。这里 attention 的作用不是对齐文字与音频，而是在已知每个 bit 的两个候选表示中，用音频证据检索最匹配的消息成分。
 

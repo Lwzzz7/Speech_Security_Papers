@@ -148,13 +148,13 @@ $$
 再归一化到单位球面：
 
 $$
-z^{(2)}=\frac{v}{|v|_2}
+z^{(2)}=\frac{v}{\|v\|_2}
 $$
 
 由于 $v$ 的每个元素为 $\pm 1$，归一化后每个坐标取值：
 
 $$
-z_i^{(2)}\in\{-\frac{1}{\sqrt{l_x}},+\frac{1}{\sqrt{l_x}}\}
+z_i^{(2)}\in\left\{-\frac{1}{\sqrt{l_x}},+\frac{1}{\sqrt{l_x}}\right\}
 $$
 
 接着施加正交旋转：
@@ -197,7 +197,8 @@ $$
 概率流 ODE 写作：
 
 $$
-\frac{dz_t}{dt}=
+\frac{dz_t}{dt}
+=
 f_t(z_t)-\frac{1}{2}g_t^2\nabla_{z_t}\log p_t(z_t)
 $$
 

@@ -335,7 +335,7 @@ Agent Guide 是一项面向智能体行为轨迹的简单水印工作。它观�
 可加入 `Overview.md` 的条目：
 
 ```md
-- [Agent Guide: A Simple Agent Behavioral Watermarking Framework](./Other_Security/2025-Agent-Guide.md)  
+- [Agent Guide: A Simple Agent Behavioral Watermarking Framework](./Agent_Watermarking/2025-Agent-Guide.md)  
   *arXiv preprint, 2025*  
   Citation: Huang, K., Zhang, Z., Yang, Z., & Zhou, L. “Agent Guide: A Simple Agent Behavioral Watermarking Framework.” *arXiv preprint arXiv:2504.05871*, 2025.  
   Links: [Paper](https://arxiv.org/abs/2504.05871) | [PDF](https://arxiv.org/pdf/2504.05871) | [Code](https://github.com/Tooooa/AgentMark)

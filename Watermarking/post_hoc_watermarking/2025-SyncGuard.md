@@ -1,4 +1,4 @@
-# SyncGuard：无需同步码的去同步鲁棒音频水印
+﻿# SyncGuard：无需同步码的去同步鲁棒音频水印
 
 ## 0. 翻译摘要原文
 
@@ -29,7 +29,7 @@
 
 对 $n$ bit 消息 $w$，线性层生成与一个谱帧同高的 $f_w$，再复制到 $T$ 帧得到 $f_{wb}$。载体谱 $s$ 经 $E_c$ 得 $f_c$，三者拼接：
 
-$$f_+=\operatorname{Concat}(f_c,s,f_{wb}),\qquad s_w=WE(f_+).$$
+$$f_+=\mathrm{Concat}(f_c,s,f_{wb}),\qquad s_w=WE(f_+).$$
 
 由于每帧都接触完整 $n$ bit，而不是每帧只带一个 bit，裁掉任意连续区域不会直接丢失特定消息位；剩余帧仍能投票。但消息容量增加会同时增加每帧负担。
 
@@ -39,7 +39,7 @@ $$f_+=\operatorname{Concat}(f_c,s,f_{wb}),\qquad s_w=WE(f_+).$$
 
 ### 3.4 保真与对抗约束
 
-波形 MSE $L_e=\operatorname{MSE}(a_w,a)$ 直接限制能量差；判别器区分原音和水印音，编码器以 $L_{adv}=\log(1-\sigma(D(a_w)))$ 缩小分布差异；消息 MSE 为 $L_w=\frac1N\sum_i(w'_i-w_i)^2$。总损失：
+波形 MSE $L_e=\mathrm{MSE}(a_w,a)$ 直接限制能量差；判别器区分原音和水印音，编码器以 $L_{adv}=\log(1-\sigma(D(a_w)))$ 缩小分布差异；消息 MSE 为 $L_w=\frac1N\sum_i(w'_i-w_i)^2$。总损失：
 
 $$L=\lambda_eL_e+\lambda_{adv}L_{adv}+\lambda_wL_w.$$
 

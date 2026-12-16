@@ -1,4 +1,4 @@
-# WMCodec：把深度水印内生到神经语音编解码器
+﻿# WMCodec：把深度水印内生到神经语音编解码器
 
 ## 0. 翻译摘要原文
 
@@ -28,7 +28,7 @@ WMCodec 把水印放在 codec encoder 与 RVQ 之间，并让提取损失穿过�
 
 每个 base-b 数字先查 embedding，所有数字均匀拼接并经两层线性得到 $z_o$，随后 Repeat 到与 speech latent 相同的 T：
 
-$$z_w=\operatorname{Repeat}(ENC_w(w)).$$
+$$z_w=\mathrm{Repeat}(ENC_w(w)).$$
 
 4@16 表示四位十六进制，容量 $\log_2(16^4)=16$ bit；4@10 为 $\log_2(10^4)\approx13.3$ bit。论文将其换算为 bps，隐含每个评测单元约一秒/每秒一条消息。
 

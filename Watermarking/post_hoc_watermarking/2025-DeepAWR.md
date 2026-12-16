@@ -1,4 +1,4 @@
-# DeepAWR：面向真实重录失真的深度音频水印
+﻿# DeepAWR：面向真实重录失真的深度音频水印
 
 ## 0. 翻译摘要原文
 
@@ -51,15 +51,15 @@ $$m'_i=F'_i[\arg\max_j |F'_i[j]|].$$
 
 ReDS 是保持波形长度不变的 12 层一维卷积网络，前 11 层后接 LeakyReLU 与 instance normalization，中间 9 层带残差连接。它以 10 秒原音为输入、真实重录音为目标；由于实际录音存在微小时移，训练不直接约束逐样本波形，而最小化 MFCC 的 RMSE：
 
-$$L_s=\operatorname{RMSE}(\operatorname{MFCC}(x_{sr}),\operatorname{MFCC}(x_{gr})).$$
+$$L_s=\mathrm{RMSE}(\mathrm{MFCC}(x_{sr}),\mathrm{MFCC}(x_{gr})).$$
 
 与 DAR、环境 RIR 及二者组合比较，ReDS 在幅度谱 MSE 上最好，但时间域 MSE 并非所有数据集最优，说明它更侧重对水印关键频谱退化的逼近。
 
 ### 3.6 损失与训练
 
-频谱保真损失为 $L_i=\operatorname{MSE}(|\operatorname{STFT}(x)|,|\operatorname{STFT}(x')|)$。解码损失同时约束无失真与 ReDS 输出：
+频谱保真损失为 $L_i=\mathrm{MSE}(|\mathrm{STFT}(x)|,|\mathrm{STFT}(x')|)$。解码损失同时约束无失真与 ReDS 输出：
 
-$$L_e=\frac{\operatorname{MSE}(m,m')+\operatorname{MSE}(m,m'_r)}{2},\qquad L_{all}=\lambda L_i+L_e.$$
+$$L_e=\frac{\mathrm{MSE}(m,m')+\mathrm{MSE}(m,m'_r)}{2},\qquad L_{all}=\lambda L_i+L_e.$$
 
 一次水印训练迭代是：采样波形和随机消息，生成水印音频，经冻结 ReDS 得到模拟重录音，分别解码，计算保真与两支恢复损失，只更新编码器和解码器。ReDS 在更早的配对训练阶段单独优化。
 

@@ -379,7 +379,7 @@ AGENTWM 面向灰盒智能体服务中的模型窃取问题。作者观察到多
 可加入 `Overview.md` 的条目：
 
 ```md
-- [On Protecting Agentic Systems' Intellectual Property via Watermarking](./Other_Security/2026-AGENTWM.md)  
+- [On Protecting Agentic Systems' Intellectual Property via Watermarking](./Agent_Watermarking/2026-AGENTWM.md)  
   *arXiv preprint, 2026*  
   Citation: Wang, L., Li, Z., Xie, Y., Wang, S., She, D., Wang, W., & Rahmel, J. “On Protecting Agentic Systems' Intellectual Property via Watermarking.” *arXiv preprint arXiv:2602.08401*, 2026.  
   Links: [Paper](https://arxiv.org/abs/2602.08401) | [PDF](https://arxiv.org/pdf/2602.08401) | Code: Not found

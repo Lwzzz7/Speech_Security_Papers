@@ -160,7 +160,7 @@ VoxWatermark针对开放环境中水印方法与语音来源变化带来的通�
 ## Overview 条目
 
 ```md
-- [VoxWatermark: A Large-Scale Benchmark for Audio Watermark Detection under Perturbations](./Watermarking/attacks_and_benchmarks/2026-VoxWatermark.md)  
+- [VoxWatermark: A Large-Scale Benchmark for Audio Watermark Detection under Perturbations](./Watermarking/post_hoc_watermarking/2026-VoxWatermark.md)  
   *Proc. Interspeech 2026, pp. 6886–6890, 2026*  
   Citation: Farnaz Sedaghati, Yuxi Wang, Zicheng Weng, Wei Rao. “VoxWatermark: A Large-Scale Benchmark for Audio Watermark Detection under Perturbations.” Proc. Interspeech 2026, pp. 6886–6890, 2026. doi:10.21437/Interspeech.2026-1771.  
   Links: [Paper](https://www.isca-archive.org/interspeech_2026/sedaghati26_interspeech.html) | [PDF](https://arxiv.org/pdf/2606.15187) | [DOI](https://doi.org/10.21437/Interspeech.2026-1771) | [arXiv](https://arxiv.org/abs/2606.15187) | [Project/Code](https://github.com/wailywang/VoxWatermark)  

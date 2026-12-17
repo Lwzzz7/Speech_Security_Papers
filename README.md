@@ -11,8 +11,7 @@ By [Weizhi Liu](https://scholar.google.com/citations?user=4y-6mXgAAAAJ&hl=zh-CN)
 - [语音隐写](#steganography)：音频隐写、自嵌入与内容取证
 - [对抗样本](#adversarial-examples)：面向语音合成与音频大模型的攻击和主动保护
 - [越狱](#jailbreak)：音频大模型越狱、红队评测与基准
-- [Other Security](#other-security)：跨模态水印、攻击与其他安全研究
-- [分级核对表](#分级核对表)
+- [Other Security](#other-security)：其他模态水印、攻击与其他安全研究
 
 ## Agent Watermarking
 
